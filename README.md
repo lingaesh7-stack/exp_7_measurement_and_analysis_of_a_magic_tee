@@ -66,8 +66,9 @@ A magic tee is normally characterised by two quantities:
 3. Measure the values from the VSWR meter for E-Arm and H-Arm as input port.
 
 ## Observation (Measurement of isolation between E and H arms)
+<img width="1600" height="1457" alt="WhatsApp Image 2026-12-23 at 2 38 54 PM" src="https://github.com/user-attachments/assets/d32feef6-1120-43eb-9efd-7b80daf7ca37" />
 
-*(Include your own table relevant to the experiment.)*
+
 
 ## Precautions
 
@@ -77,4 +78,4 @@ A magic tee is normally characterised by two quantities:
 
 ## Conclusion
 
-*(Write your own.)*
+<img width="1600" height="671" alt="WhatsApp Image 2026-12-23 at 2 39 01 PM" src="https://github.com/user-attachments/assets/bb07e418-1454-489b-bc10-c5bac06aaf08" />
